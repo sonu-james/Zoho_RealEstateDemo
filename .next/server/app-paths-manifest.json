@@ -1,4 +1,8 @@
 {
-  "/api/test-db/route": "app/api/test-db/route.js",
-  "/(dashboard)/dashboard/properties/page": "app/(dashboard)/dashboard/properties/page.js"
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
+  "/(dashboard)/dashboard/properties/page": "app/(dashboard)/dashboard/properties/page.js",
+  "/(dashboard)/dashboard/leads/page": "app/(dashboard)/dashboard/leads/page.js"
 }
